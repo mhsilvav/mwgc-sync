@@ -2,6 +2,8 @@
   <img src="docs/img/logo.png" alt="MWGC-Sync" width="120">
 </p>
 
+<p align="center"><b>Español</b> | <a href="README.en.md">English</a></p>
+
 # MWGC-Sync
 
 Sincroniza automáticamente tus actividades de MyWhoosh con Garmin Connect, sin subir cada actividad (.fit) a mano.

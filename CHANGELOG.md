@@ -1,3 +1,5 @@
+**Español** | [English](CHANGELOG.en.md)
+
 # Registro de cambios
 
 Todas las versiones publicadas de MWGC-Sync quedan aquí, de la más reciente a la más antigua.
